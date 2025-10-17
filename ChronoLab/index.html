@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoLab - Waktu Multifungsi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ChronoLab</h1>
+            <p>Multifunctional Time System</p>
+        </div>
+        
+        <div class="tabs">
+            <div class="tab active" data-tab="clock">Jam Digital</div>
+            <div class="tab" data-tab="stopwatch">Stopwatch</div>
+            <div class="tab" data-tab="alarm">Alarm</div>
+        </div>
+        
+        <div class="panel active" id="clock-panel">
+            <div class="clock-display">
+                <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+            </div>
+            <div class="date-display" id="date-display">Senin, 1 Januari 2023</div>
+        </div>
+        
+        <div class="panel" id="stopwatch-panel">
+            <div class="stopwatch-display">
+                <span id="sw-minutes">00</span>:<span id="sw-seconds">00</span>:<span id="sw-milliseconds">00</span>
+            </div>
+            <div class="controls">
+                <button class="btn btn-primary" id="start-btn">Start</button>
+                <button class="btn btn-primary" id="pause-btn">Pause</button>
+                <button class="btn btn-danger" id="reset-btn">Reset</button>
+            </div>
+        </div>
+        
+        <div class="panel" id="alarm-panel">
+            <div class="alarm-display">
+                <span id="alarm-hours">00</span>:<span id="alarm-minutes">00</span>
+            </div>
+            <div class="alarm-controls">
+                <div class="time-input">
+                    <select id="alarm-hour-select">
+                        <!-- Opsi jam akan diisi oleh JavaScript -->
+                    </select>
+                    <span>:</span>
+                    <select id="alarm-minute-select">
+                        <!-- Opsi menit akan diisi oleh JavaScript -->
+                    </select>
+                </div>
+                <div class="controls">
+                    <button class="btn btn-primary" id="set-alarm-btn">Set Alarm</button>
+                    <button class="btn btn-danger" id="clear-alarm-btn">Clear Alarm</button>
+                </div>
+                <div class="alarm-status" id="alarm-status"></div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            ChronoLab v1.0 | Retro-Futuristic Time System
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
